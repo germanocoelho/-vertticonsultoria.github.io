@@ -10,7 +10,6 @@ drwxr-xr-x 8 runner runner     4096 Nov 26 04:44 .
 drwxr-xr-x 3 runner runner     4096 Nov 26 04:44 ..
 drwxr-xr-x 7 runner runner     4096 Nov 26 04:44 .git
 drwxr-xr-x 3 runner runner     4096 Nov 26 04:44 .github
--rw-r--r-- 1 runner runner     4086 Nov 26 04:44 Assistente.md
 -rw-r--r-- 1 runner runner       24 Nov 26 04:44 CNAME
 -rw-r--r-- 1 runner runner 13867907 Nov 26 04:44 Plano de Trabalho corrigido enviado por Tchaia.pdf
 -rw-r--r-- 1 runner runner       30 Nov 26 04:44 README.md

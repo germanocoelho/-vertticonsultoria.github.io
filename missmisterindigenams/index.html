@@ -1091,7 +1091,7 @@ function render(){
   $('#contato').innerHTML=ct.length?ct.join('<br>'):esc(t('soon'));
   $('#orgn').textContent=C.org||'';
   $('#cp').textContent=`© ${C.edicao} Miss e Mister Indígena Brasil. Miss Indígena Brasil® é marca registrada no INPI.`;
-  const su=C.site||(/^https?:$/.test(location.protocol)&&!/Assistente|provedor|usercontent/i.test(location.hostname)&&!window.Assistente?location.href.split('#')[0]:'https://Assistente.ai/artifact/6bH2daftJPN4cAdFMwgQib');$$('[data-share]').forEach(a=>a.href='https://wa.me/?text='+encodeURIComponent(t('shmsg')+' '+su+(BR?'#'+BR:'')));
+  const su=C.site||(/^https?:$/.test(location.protocol)?location.href.split('#')[0]:'https://www.vertticonsultoria.com.br/missmisterindigenams/');$$('[data-share]').forEach(a=>a.href='https://wa.me/?text='+encodeURIComponent(t('shmsg')+' '+su+(BR?'#'+BR:'')));
   viewBR();gallery();count();step(cs,true);splitH();renderBR();
 }
 const barsIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){$$('#bars i').forEach(i=>i.style.width=i.dataset.w+'%');$$('#bars b').forEach(b=>{const v=+b.dataset.v,s0=performance.now();const f=n=>{const u=Math.min((n-s0)/1300,1);b.textContent=Math.round(v*u);if(u<1)requestAnimationFrame(f)};requestAnimationFrame(f)});barsIO.unobserve(e.target)}})},{threshold:.3});
@@ -1156,9 +1156,7 @@ $('#rcopy').onclick=async()=>{try{await navigator.clipboard.writeText(regTxt());
 let DL=null;
 async function saveFile(name,data,type){if(DL){try{await DL.save({filename:name,data:new Blob([data],{type})});return true}catch(e){return false}}
   try{const u=URL.createObjectURL(new Blob([data],{type}));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return true}catch(e){return false}}
-const inArtifact=!!window.Assistente;
-if(!inArtifact)$('#rdown').hidden=false;
-if(window.Assistente&&Assistente.use)Assistente.use('downloads').then(d=>{DL=d;if(d)$('#rdown').hidden=false}).catch(()=>{});
+$('#rdown').hidden=false;
 $('#rdown').onclick=()=>saveFile(`regulamento-miss-mister-indigena-ms-${C.edicao}-${L}.txt`,regTxt(),'text/plain;charset=utf-8');
 
 /* ---------- navegação ---------- */
@@ -1192,7 +1190,7 @@ $('#imcfg').onclick=()=>{const tx=$('#cfgtxt');if(tx.hidden||!tx.value.trim()){t
 $('#rst').onclick=()=>{st.del('mmi_cfg');C=structuredClone(BASE);fillAdm();render();amsg('Voltou à versão publicada.')};
 $('#npgo').onclick=async()=>{const a=$('#np').value,b=$('#np2').value;if(a.length<8)return amsg('Use ao menos 8 caracteres.');if(a!==b)return amsg('As senhas não conferem.');C.senha=await sha(a);if(DOCS)C.docs=await encDocs(a,DOCS);if(PK){await pKey(a,crypto.getRandomValues(new Uint8Array(16)));await saveProc()}saveC();$('#np').value=$('#np2').value='';amsg('Senha trocada. Baixe o site atualizado para valer no domínio.')};
 $('#exsite').onclick=async()=>{let src=null;
-  try{if(location.protocol.startsWith('http')&&!inArtifact){const r=await fetch(location.href,{cache:'no-store'});if(r.ok)src=await r.text()}}catch(e){}
+  try{if(location.protocol.startsWith('http')){const r=await fetch(location.href,{cache:'no-store'});if(r.ok)src=await r.text()}}catch(e){}
   if(!src||!src.includes('<script id="cfg"'))src=SRC0;
   const j=JSON.stringify(C).replace(/</g,'\\u003c');
   const out=src.replace(/(<script id="cfg" type="application\/json">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+j+b);
