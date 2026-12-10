@@ -1,18 +1,12 @@
 {
- "atualizado_em": "2026-12-03T15:41:34Z",
+ "atualizado_em": "2026-12-10T03:58:14Z",
  "tipo_ultima_execucao": "semanal",
  "etapas": {
   "rpi": {
-   "status": "aviso",
-   "quando": "2026-12-03T15:41:34Z",
-   "detalhe": "RPIs 2917-2920 indisponíveis (números futuros ou INPI fora do ar)",
-   "integridade": "base anterior preservada — nada foi perdido"
-  },
-  "disparo_diario": {
-   "status": "aviso",
-   "quando": "2026-12-10T03:48:36Z",
-   "detalhe": "0 contatos enviados hoje, distribuídos entre 0 remetente(s) ativo(s): ",
-   "integridade": "sem falhas"
+   "status": "ok",
+   "quando": "2026-12-10T03:58:14Z",
+   "detalhe": "RPIs 2917-2918 processadas, +184 titulares MS (total 3,580)",
+   "integridade": ""
   }
  },
  "alertas": [],
