@@ -1,18 +1,12 @@
 {
- "atualizado_em": "2026-12-10T03:58:14Z",
+ "atualizado_em": "2026-12-16T21:33:59Z",
  "tipo_ultima_execucao": "semanal",
  "etapas": {
   "rpi": {
    "status": "ok",
-   "quando": "2026-12-10T03:58:14Z",
-   "detalhe": "RPIs 2917-2918 processadas, +184 titulares MS (total 3,580)",
+   "quando": "2026-12-16T21:33:59Z",
+   "detalhe": "RPIs 2919-2919 processadas, +107 titulares MS (total 3,687)",
    "integridade": ""
-  },
-  "disparo_diario": {
-   "status": "aviso",
-   "quando": "2026-12-16T21:26:52Z",
-   "detalhe": "0 contatos enviados hoje, distribuídos entre 0 remetente(s) ativo(s): ",
-   "integridade": "sem falhas"
   }
  },
  "alertas": [],
