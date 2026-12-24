@@ -5,144 +5,144 @@ Linux runnervmdxvd2 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 0
 === pwd ===
 /home/runner/work/-vertticonsultoria.github.io/-vertticonsultoria.github.io
 === arquivos na raiz do repo ===
-total 26988
-drwxr-xr-x 9 runner runner     4096 Dec 20 17:07 .
-drwxr-xr-x 3 runner runner     4096 Dec 20 17:07 ..
-drwxr-xr-x 7 runner runner     4096 Dec 20 17:07 .git
-drwxr-xr-x 3 runner runner     4096 Dec 20 17:07 .github
--rw-r--r-- 1 runner runner       24 Dec 20 17:07 CNAME
--rw-r--r-- 1 runner runner 13773645 Dec 20 17:07 Plano de Trabalho corrigido enviado por Tchaia.pdf
--rw-r--r-- 1 runner runner       30 Dec 20 17:07 README.md
--rw-r--r-- 1 runner runner    17059 Dec 20 17:07 VERTTI_NOTICIAS.zip
--rw-r--r-- 1 runner runner     7551 Dec 20 17:07 abertura.js
--rw-r--r-- 1 runner runner    27565 Dec 20 17:07 cadastro-software.html
--rw-r--r-- 1 runner runner   252987 Dec 20 17:07 captura.html
--rw-r--r-- 1 runner runner      216 Dec 20 17:07 dados.json
--rw-r--r-- 1 runner runner     8588 Dec 20 17:07 diagnostico_ultima_execucao.txt
--rw-r--r-- 1 runner runner   696163 Dec 20 17:07 escritorio.html
-drwxr-xr-x 2 runner runner     4096 Dec 20 17:07 foto
--rw-r--r-- 1 runner runner     2297 Dec 20 17:16 funil_historico.json
--rw-r--r-- 1 runner runner  1206380 Dec 20 17:07 index.html
-drwxr-xr-x 2 runner runner     4096 Dec 20 17:07 leitor
--rw-r--r-- 1 runner runner   244699 Dec 20 17:07 marca.html
--rw-r--r-- 1 runner runner   421888 Dec 20 17:07 marcas_ms.sqlite
-drwxr-xr-x 2 runner runner     4096 Dec 20 17:07 missmisterindigenams
--rw-r--r-- 1 runner runner     7349 Dec 20 17:07 moderno.css
--rw-r--r-- 1 runner runner     3121 Dec 20 17:07 moderno.js
-drwxr-xr-x 3 runner runner     4096 Dec 20 17:16 motor
--rw-r--r-- 1 runner runner      360 Dec 20 17:07 motor_config.json
--rw-r--r-- 1 runner runner   447053 Dec 20 17:07 motor_enviados.json
--rw-r--r-- 1 runner runner  1499675 Dec 20 17:16 motor_fila_leve.csv
--rw-r--r-- 1 runner runner     2927 Dec 20 17:16 motor_status.json
--rw-r--r-- 1 runner runner       77 Dec 20 17:07 robots.txt
--rw-r--r-- 1 runner runner      280 Dec 20 17:07 sitemap.xml
-drwxr-xr-x 2 runner runner     4096 Dec 20 17:07 ufms
--rw-r--r-- 1 runner runner  8920169 Dec 20 17:07 versao_preliminar_participacao_social_povos_indigenas_suas_marca_d_agua.pdf
--rw-r--r-- 1 runner runner       24 Dec 20 17:07 vertti-depoimentos.json
--rw-r--r-- 1 runner runner       17 Dec 20 17:07 vertti-marcas-vitrine.json
+total 27012
+drwxr-xr-x 9 runner runner     4096 Dec 24 03:01 .
+drwxr-xr-x 3 runner runner     4096 Dec 24 03:01 ..
+drwxr-xr-x 7 runner runner     4096 Dec 24 03:01 .git
+drwxr-xr-x 3 runner runner     4096 Dec 24 03:01 .github
+-rw-r--r-- 1 runner runner       24 Dec 24 03:01 CNAME
+-rw-r--r-- 1 runner runner 13773645 Dec 24 03:01 Plano de Trabalho corrigido enviado por Tchaia.pdf
+-rw-r--r-- 1 runner runner       30 Dec 24 03:01 README.md
+-rw-r--r-- 1 runner runner    17059 Dec 24 03:01 VERTTI_NOTICIAS.zip
+-rw-r--r-- 1 runner runner     7551 Dec 24 03:01 abertura.js
+-rw-r--r-- 1 runner runner    27565 Dec 24 03:01 cadastro-software.html
+-rw-r--r-- 1 runner runner   252987 Dec 24 03:01 captura.html
+-rw-r--r-- 1 runner runner      216 Dec 24 03:01 dados.json
+-rw-r--r-- 1 runner runner     8646 Dec 24 03:01 diagnostico_ultima_execucao.txt
+-rw-r--r-- 1 runner runner   696163 Dec 24 03:01 escritorio.html
+drwxr-xr-x 2 runner runner     4096 Dec 24 03:01 foto
+-rw-r--r-- 1 runner runner     2474 Dec 24 03:10 funil_historico.json
+-rw-r--r-- 1 runner runner  1212790 Dec 24 03:01 index.html
+drwxr-xr-x 2 runner runner     4096 Dec 24 03:01 leitor
+-rw-r--r-- 1 runner runner   244699 Dec 24 03:01 marca.html
+-rw-r--r-- 1 runner runner   434176 Dec 24 03:01 marcas_ms.sqlite
+drwxr-xr-x 2 runner runner     4096 Dec 24 03:01 missmisterindigenams
+-rw-r--r-- 1 runner runner     7349 Dec 24 03:01 moderno.css
+-rw-r--r-- 1 runner runner     3121 Dec 24 03:01 moderno.js
+drwxr-xr-x 3 runner runner     4096 Dec 24 03:10 motor
+-rw-r--r-- 1 runner runner      360 Dec 24 03:01 motor_config.json
+-rw-r--r-- 1 runner runner   474653 Dec 24 03:01 motor_enviados.json
+-rw-r--r-- 1 runner runner  1482582 Dec 24 03:10 motor_fila_leve.csv
+-rw-r--r-- 1 runner runner     2929 Dec 24 03:10 motor_status.json
+-rw-r--r-- 1 runner runner       77 Dec 24 03:01 robots.txt
+-rw-r--r-- 1 runner runner      280 Dec 24 03:01 sitemap.xml
+drwxr-xr-x 2 runner runner     4096 Dec 24 03:01 ufms
+-rw-r--r-- 1 runner runner  8920169 Dec 24 03:01 versao_preliminar_participacao_social_povos_indigenas_suas_marca_d_agua.pdf
+-rw-r--r-- 1 runner runner       24 Dec 24 03:01 vertti-depoimentos.json
+-rw-r--r-- 1 runner runner       17 Dec 24 03:01 vertti-marcas-vitrine.json
 === arquivos em motor/ ===
-total 290004
-drwxr-xr-x 3 runner runner      4096 Dec 20 17:16 .
-drwxr-xr-x 9 runner runner      4096 Dec 20 17:07 ..
--rw-r--r-- 1 runner runner      9924 Dec 20 17:07 0_baixar_receita.py
--rw-r--r-- 1 runner runner      8329 Dec 20 17:07 1_destilar_ms.py
--rw-r--r-- 1 runner runner     14650 Dec 20 17:07 2_gerar_lote.py
--rw-r--r-- 1 runner runner      7712 Dec 20 17:07 3_cruzar_inpi_exportar.py
--rw-r--r-- 1 runner runner      8443 Dec 20 17:07 4_disparo_diario.py
--rw-r--r-- 1 runner runner      9513 Dec 20 17:07 README_MOTOR.md
--rw-r--r-- 1 runner runner 296804352 Dec 20 17:16 base_ms.sqlite
--rw-r--r-- 1 runner runner        37 Dec 20 17:16 conferencia_inpi.csv
-drwxr-xr-x 2 runner runner      4096 Dec 20 17:10 dados_receita
--rw-r--r-- 1 runner runner        43 Dec 20 17:16 jucems_atual.csv
--rw-r--r-- 1 runner runner     11669 Dec 20 17:07 jucems_real.py
--rw-r--r-- 1 runner runner        93 Dec 20 17:16 lote_bruto.csv
--rw-r--r-- 1 runner runner      5480 Dec 20 17:07 monitor_limite_diario.py
--rw-r--r-- 1 runner runner     22271 Dec 20 17:07 pipeline_ci.py
--rw-r--r-- 1 runner runner        63 Dec 20 17:16 prospectos_brevo.csv
--rw-r--r-- 1 runner runner       768 Dec 20 17:07 teste_jucems_resultado.txt
--rw-r--r-- 1 runner runner      1643 Dec 20 17:07 verificar_ciclo_mensal.py
+total 289972
+drwxr-xr-x 3 runner runner      4096 Dec 24 03:10 .
+drwxr-xr-x 9 runner runner      4096 Dec 24 03:01 ..
+-rw-r--r-- 1 runner runner      9924 Dec 24 03:01 0_baixar_receita.py
+-rw-r--r-- 1 runner runner      8329 Dec 24 03:01 1_destilar_ms.py
+-rw-r--r-- 1 runner runner     14650 Dec 24 03:01 2_gerar_lote.py
+-rw-r--r-- 1 runner runner      7712 Dec 24 03:01 3_cruzar_inpi_exportar.py
+-rw-r--r-- 1 runner runner      8443 Dec 24 03:01 4_disparo_diario.py
+-rw-r--r-- 1 runner runner      9513 Dec 24 03:01 README_MOTOR.md
+-rw-r--r-- 1 runner runner 296771584 Dec 24 03:10 base_ms.sqlite
+-rw-r--r-- 1 runner runner        37 Dec 24 03:10 conferencia_inpi.csv
+drwxr-xr-x 2 runner runner      4096 Dec 24 03:04 dados_receita
+-rw-r--r-- 1 runner runner        43 Dec 24 03:10 jucems_atual.csv
+-rw-r--r-- 1 runner runner     11669 Dec 24 03:01 jucems_real.py
+-rw-r--r-- 1 runner runner        93 Dec 24 03:10 lote_bruto.csv
+-rw-r--r-- 1 runner runner      5480 Dec 24 03:01 monitor_limite_diario.py
+-rw-r--r-- 1 runner runner     22271 Dec 24 03:01 pipeline_ci.py
+-rw-r--r-- 1 runner runner        63 Dec 24 03:10 prospectos_brevo.csv
+-rw-r--r-- 1 runner runner       768 Dec 24 03:01 teste_jucems_resultado.txt
+-rw-r--r-- 1 runner runner      1643 Dec 24 03:01 verificar_ciclo_mensal.py
 === motor/dados_receita (se existir) ===
-total 6736220
-drwxr-xr-x 2 runner runner       4096 Dec 20 17:10 .
-drwxr-xr-x 3 runner runner       4096 Dec 20 17:16 ..
--rw-r--r-- 1 runner runner  588448407 Dec 20 17:07 Empresas0.zip
--rw-r--r-- 1 runner runner   77909558 Dec 20 17:07 Empresas1.zip
--rw-r--r-- 1 runner runner   79130980 Dec 20 17:07 Empresas2.zip
--rw-r--r-- 1 runner runner   85100378 Dec 20 17:07 Empresas3.zip
--rw-r--r-- 1 runner runner   90210428 Dec 20 17:07 Empresas4.zip
--rw-r--r-- 1 runner runner   97287015 Dec 20 17:07 Empresas5.zip
--rw-r--r-- 1 runner runner   94161048 Dec 20 17:08 Empresas6.zip
--rw-r--r-- 1 runner runner   98627213 Dec 20 17:08 Empresas7.zip
--rw-r--r-- 1 runner runner   98673101 Dec 20 17:08 Empresas8.zip
--rw-r--r-- 1 runner runner   94250883 Dec 20 17:08 Empresas9.zip
--rw-r--r-- 1 runner runner 2354172516 Dec 20 17:09 Estabelecimentos0.zip
--rw-r--r-- 1 runner runner  342006191 Dec 20 17:09 Estabelecimentos1.zip
--rw-r--r-- 1 runner runner  336102041 Dec 20 17:09 Estabelecimentos2.zip
--rw-r--r-- 1 runner runner  369560543 Dec 20 17:09 Estabelecimentos3.zip
--rw-r--r-- 1 runner runner  339625992 Dec 20 17:09 Estabelecimentos4.zip
--rw-r--r-- 1 runner runner  340345002 Dec 20 17:09 Estabelecimentos5.zip
--rw-r--r-- 1 runner runner  367239814 Dec 20 17:09 Estabelecimentos6.zip
--rw-r--r-- 1 runner runner  335913355 Dec 20 17:09 Estabelecimentos7.zip
--rw-r--r-- 1 runner runner  355175822 Dec 20 17:09 Estabelecimentos8.zip
--rw-r--r-- 1 runner runner  353805780 Dec 20 17:09 Estabelecimentos9.zip
--rw-r--r-- 1 runner runner      43443 Dec 20 17:10 Municipios.zip
+total 6736236
+drwxr-xr-x 2 runner runner       4096 Dec 24 03:04 .
+drwxr-xr-x 3 runner runner       4096 Dec 24 03:10 ..
+-rw-r--r-- 1 runner runner  588448407 Dec 24 03:01 Empresas0.zip
+-rw-r--r-- 1 runner runner   77909558 Dec 24 03:01 Empresas1.zip
+-rw-r--r-- 1 runner runner   79130980 Dec 24 03:01 Empresas2.zip
+-rw-r--r-- 1 runner runner   85100378 Dec 24 03:01 Empresas3.zip
+-rw-r--r-- 1 runner runner   90210428 Dec 24 03:01 Empresas4.zip
+-rw-r--r-- 1 runner runner   97287015 Dec 24 03:01 Empresas5.zip
+-rw-r--r-- 1 runner runner   94161048 Dec 24 03:02 Empresas6.zip
+-rw-r--r-- 1 runner runner   98627213 Dec 24 03:02 Empresas7.zip
+-rw-r--r-- 1 runner runner   98673101 Dec 24 03:02 Empresas8.zip
+-rw-r--r-- 1 runner runner   94250883 Dec 24 03:02 Empresas9.zip
+-rw-r--r-- 1 runner runner 2354172516 Dec 24 03:03 Estabelecimentos0.zip
+-rw-r--r-- 1 runner runner  342006191 Dec 24 03:03 Estabelecimentos1.zip
+-rw-r--r-- 1 runner runner  336102041 Dec 24 03:03 Estabelecimentos2.zip
+-rw-r--r-- 1 runner runner  369560543 Dec 24 03:03 Estabelecimentos3.zip
+-rw-r--r-- 1 runner runner  339625992 Dec 24 03:03 Estabelecimentos4.zip
+-rw-r--r-- 1 runner runner  340345002 Dec 24 03:03 Estabelecimentos5.zip
+-rw-r--r-- 1 runner runner  367239814 Dec 24 03:03 Estabelecimentos6.zip
+-rw-r--r-- 1 runner runner  335913355 Dec 24 03:03 Estabelecimentos7.zip
+-rw-r--r-- 1 runner runner  355175822 Dec 24 03:03 Estabelecimentos8.zip
+-rw-r--r-- 1 runner runner  353805780 Dec 24 03:04 Estabelecimentos9.zip
+-rw-r--r-- 1 runner runner      43443 Dec 24 03:04 Municipios.zip
 === conteudo motor_status.json (se existir) ===
 {
- "atualizado_em": "2026-12-20T17:16:36Z",
+ "atualizado_em": "2026-12-24T03:10:25Z",
  "tipo_ultima_execucao": "mensal",
  "etapas": {
   "download": {
    "status": "ok",
-   "quando": "2026-12-20T17:10:01Z",
+   "quando": "2026-12-24T03:04:05Z",
    "detalhe": "21 arquivos, 6.9 GB, ref 2026-12",
    "integridade": ""
   },
   "integridade_zips": {
    "status": "ok",
-   "quando": "2026-12-20T17:11:01Z",
+   "quando": "2026-12-24T03:05:04Z",
    "detalhe": "todos os ZIPs íntegros",
    "integridade": "zipfile.testzip aprovado em 100%"
   },
   "destilaria": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:26Z",
+   "quando": "2026-12-24T03:10:16Z",
    "detalhe": "1,008,204 estabelecimentos MS",
    "integridade": "faixa de sanidade ok; Campo Grande presente"
   },
   "rpi": {
    "status": "aviso",
-   "quando": "2026-12-20T17:16:31Z",
-   "detalhe": "RPIs 2920-2923 indisponíveis (números futuros ou INPI fora do ar)",
+   "quando": "2026-12-24T03:10:21Z",
+   "detalhe": "RPIs 2921-2924 indisponíveis (números futuros ou INPI fora do ar)",
    "integridade": "base anterior preservada — nada foi perdido"
   },
   "jucems": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:35Z",
+   "quando": "2026-12-24T03:10:24Z",
    "detalhe": "dado oficial da JUCEMS obtido, mas só em nível estadual (a JUCEMS parou de publicar por município neste recurso): período 2026, mês JUL: 1437 constituições; acumulado no ano: 10415.",
    "integridade": "não usado na pontuação por cidade (sem granularidade), mas registrado para acompanhamento"
   },
   "filtro_inpi": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:36Z",
+   "quando": "2026-12-24T03:10:25Z",
    "detalhe": "0 removidos por marca existente",
    "integridade": ""
   },
   "lote": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:36Z",
+   "quando": "2026-12-24T03:10:25Z",
    "detalhe": "0 contatos válidos (raios 1,2)",
-   "integridade": "dedupe ok; 0 e-mails inválidos descartados; fila persistente: 3524 aguardando o próximo ciclo"
+   "integridade": "dedupe ok; 0 e-mails inválidos descartados; fila persistente: 3391 aguardando o próximo ciclo"
   },
   "brevo": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:36Z",
+   "quando": "2026-12-24T03:10:25Z",
    "detalhe": "envio direto desligado neste ciclo mensal — a fila foi atualizada (novos candidatos entraram, antigos expiraram) e o envio de verdade acontece todo dia, com aquecimento gradual, pelo motor_retry/4_disparo_diario.py",
    "integridade": "ver etapa 'disparo_diario' no status de cada dia para o volume real enviado"
   },
   "funil": {
    "status": "ok",
-   "quando": "2026-12-20T17:16:36Z",
-   "detalhe": "13 ciclo(s) no histórico — abertura/clique real fica em Brevo: Automations > Workflows > Activity (não duplicado aqui para não arriscar guardar dado pessoal nem depender de campo em depreciação)",
+   "quando": "2026-12-24T03:10:25Z",
+   "detalhe": "14 ciclo(s) no histórico — abertura/clique real fica em Brevo: Automations > Workflows > Activity (não duplicado aqui para não arriscar guardar dado pessoal nem depender de campo em depreciação)",
    "integridade": ""
   }
  },
@@ -150,13 +150,13 @@ drwxr-xr-x 3 runner runner       4096 Dec 20 17:16 ..
   {
    "nivel": "aviso",
    "msg": "Lote veio com só 0/100 contatos nos raios 1,2 — estoque de empresas novas qualificadas está diminuindo nesta região. Ligue 'raios_auto_expandir' na configuração, ou amplie os raios manualmente, se quiser manter o volume.",
-   "quando": "2026-12-20T17:16:36Z"
+   "quando": "2026-12-24T03:10:25Z"
   }
  ],
  "metricas": {
-  "enviados_total": 6479,
+  "enviados_total": 6879,
   "ultimo_lote": 95,
-  "ultimo_disparo_diario": 0
+  "ultimo_disparo_diario": 100
  },
  "proximas": {
   "semanal": "toda quarta-feira, 13:00 UTC (~10:00 Campo Grande/MS)",
