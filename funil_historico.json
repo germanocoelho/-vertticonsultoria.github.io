@@ -102,5 +102,13 @@
   "enviados_neste_ciclo": 95,
   "enviados_total_historico": 6479,
   "fila_restante": 3524
+ },
+ {
+  "data": "2026-12-24T03:10:25Z",
+  "tipo": "mensal",
+  "ref_dados": "2026-12",
+  "enviados_neste_ciclo": 95,
+  "enviados_total_historico": 6879,
+  "fila_restante": 3391
  }
 ]
