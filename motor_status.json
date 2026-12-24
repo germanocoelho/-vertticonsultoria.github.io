@@ -55,6 +55,12 @@
    "quando": "2026-12-24T03:10:25Z",
    "detalhe": "14 ciclo(s) no histórico — abertura/clique real fica em Brevo: Automations > Workflows > Activity (não duplicado aqui para não arriscar guardar dado pessoal nem depender de campo em depreciação)",
    "integridade": ""
+  },
+  "disparo_diario": {
+   "status": "ok",
+   "quando": "2026-12-24T19:19:08Z",
+   "detalhe": "100 contatos enviados hoje, distribuídos entre 1 remetente(s) ativo(s): principal=100",
+   "integridade": "sem falhas"
   }
  },
  "alertas": [
@@ -65,7 +71,7 @@
   }
  ],
  "metricas": {
-  "enviados_total": 6879,
+  "enviados_total": 6979,
   "ultimo_lote": 95,
   "ultimo_disparo_diario": 100
  },
