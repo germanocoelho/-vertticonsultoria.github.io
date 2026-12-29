@@ -58,9 +58,9 @@
   },
   "disparo_diario": {
    "status": "ok",
-   "quando": "2026-12-28T23:06:07Z",
-   "detalhe": "100 contatos enviados hoje, distribuídos entre 1 remetente(s) ativo(s): principal=100",
-   "integridade": "sem falhas"
+   "quando": "2026-12-29T20:32:46Z",
+   "detalhe": "99 contatos enviados hoje, distribuídos entre 1 remetente(s) ativo(s): principal=99",
+   "integridade": "1 falhas pontuais"
   }
  },
  "alertas": [
@@ -71,9 +71,9 @@
   }
  ],
  "metricas": {
-  "enviados_total": 7379,
+  "enviados_total": 7478,
   "ultimo_lote": 95,
-  "ultimo_disparo_diario": 100
+  "ultimo_disparo_diario": 99
  },
  "proximas": {
   "semanal": "toda quarta-feira, 13:00 UTC (~10:00 Campo Grande/MS)",
