@@ -7,11 +7,17 @@
    "quando": "2026-12-30T20:05:52Z",
    "detalhe": "RPIs 2921-2921 processadas, +139 titulares MS (total 3,963)",
    "integridade": ""
+  },
+  "disparo_diario": {
+   "status": "ok",
+   "quando": "2026-12-31T20:18:41Z",
+   "detalhe": "100 contatos enviados hoje, distribuídos entre 1 remetente(s) ativo(s): principal=100",
+   "integridade": "sem falhas"
   }
  },
  "alertas": [],
  "metricas": {
-  "enviados_total": 7578,
+  "enviados_total": 7678,
   "ultimo_lote": 95,
   "ultimo_disparo_diario": 100
  },
