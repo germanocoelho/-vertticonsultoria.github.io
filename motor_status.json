@@ -10,14 +10,14 @@
   },
   "disparo_diario": {
    "status": "ok",
-   "quando": "2026-12-31T20:18:41Z",
+   "quando": "2027-01-01T20:37:42Z",
    "detalhe": "100 contatos enviados hoje, distribuídos entre 1 remetente(s) ativo(s): principal=100",
    "integridade": "sem falhas"
   }
  },
  "alertas": [],
  "metricas": {
-  "enviados_total": 7678,
+  "enviados_total": 7778,
   "ultimo_lote": 95,
   "ultimo_disparo_diario": 100
  },
